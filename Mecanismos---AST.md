@@ -35,7 +35,7 @@
 | ------------------------- | ------------------- |
 | Operación                 | updateUsingPOST |
 | Plataforma Origen         | ESB |
-| Plataforma Destino        | AST |
+| Plataforma Destino        | FLEXCUBE |
 | Protocolo                 | HTTPS |
 | Formato                   | JSON |
 
