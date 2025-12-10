@@ -14,7 +14,7 @@
 | -------------------------- | -------------------------- |
 | Operación | updateUsingPOST |
 | Entidad | AST |
-| Plataforma | Backend Convenio |
+| Plataforma |  |
 | Protocolo | HTTPS |
 | Formato | JSON |
 | Modelo Consumo | Request/Reply Síncrono |
