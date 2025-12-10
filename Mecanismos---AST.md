@@ -13,7 +13,7 @@
 | Servicio | GMF |
 | -------------------------- | -------------------------- |
 | Operación | updateUsingPOST |
-| Entidad | FLEXCUBE |
+| Entidad |  |
 | Plataforma | IIB |
 | Protocolo | HTTPS |
 | Formato | JSON |
