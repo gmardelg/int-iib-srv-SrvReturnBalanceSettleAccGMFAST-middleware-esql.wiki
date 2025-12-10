@@ -13,8 +13,8 @@
 | Servicio | GMF |
 | -------------------------- | -------------------------- |
 | Operación | updateUsingPOST |
-| Entidad |  |
-| Plataforma | IIB |
+| Entidad | AST |
+| Plataforma | Backend Convenio |
 | Protocolo | HTTPS |
 | Formato | JSON |
 | Modelo Consumo | Request/Reply Síncrono |
