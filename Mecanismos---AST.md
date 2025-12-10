@@ -12,7 +12,7 @@
 
 | Servicio | GMF |
 | -------------------------- | -------------------------- |
-| Operación | updateUsingPOST |
+| Operación |  |
 | Entidad | AST |
 | Plataforma | IIB |
 | Protocolo | HTTPS |
