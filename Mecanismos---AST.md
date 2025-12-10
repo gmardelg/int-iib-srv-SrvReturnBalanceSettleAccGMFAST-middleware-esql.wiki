@@ -12,8 +12,8 @@
 
 | Servicio | GMF |
 | -------------------------- | -------------------------- |
-| Operación |  |
-| Entidad | AST |
+| Operación | updateUsingPOST |
+| Entidad | FLEXCUBE |
 | Plataforma | IIB |
 | Protocolo | HTTPS |
 | Formato | JSON |
@@ -35,7 +35,7 @@
 | ------------------------- | ------------------- |
 | Operación                 | updateUsingPOST |
 | Plataforma Origen         | ESB |
-| Plataforma Destino        | FLEXCUBE |
+| Plataforma Destino        | AST |
 | Protocolo                 | HTTPS |
 | Formato                   | JSON |
 
