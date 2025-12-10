@@ -14,7 +14,7 @@
 | -------------------------- | -------------------------- |
 | Operación | updateUsingPOST |
 | Entidad | AST |
-| Plataforma |  |
+| Plataforma | IIB |
 | Protocolo | HTTPS |
 | Formato | JSON |
 | Modelo Consumo | Request/Reply Síncrono |
