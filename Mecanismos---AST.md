@@ -3,7 +3,9 @@
 ## Especificación Técnica Servicio: "SrvReturnBalanceSettleAccGMFAST" - "AddReturnBalanceSettleAccGMF"
 
 ## Información Mensajería
-
+| No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
+| --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
+| 1   | SrvReturnBalanceSettleAccGMFAST | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | AST | AddReturnBalanceSettleAccGMF | accounts |
 
 
 ## Información del Legado
