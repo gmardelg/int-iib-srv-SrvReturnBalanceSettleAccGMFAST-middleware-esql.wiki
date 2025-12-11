@@ -16,7 +16,7 @@
 | Entidad | AST |
 | Plataforma | IIB |
 | Protocolo | HTTPS |
-| Formato | XML |
+| Formato | ISO8583 |
 | Modelo Consumo | Request/Reply Síncrono |
 
 ## Contexto de exposicion Backend
