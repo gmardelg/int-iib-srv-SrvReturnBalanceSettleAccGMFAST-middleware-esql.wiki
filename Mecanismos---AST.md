@@ -5,7 +5,7 @@
 ## Información Mensajería
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvReturnBalanceSettleAccGMFAST | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | AST | AddReturnBalanceSettleAccGMF | accounts |
+| 1   | ReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | AST | AddReturnBalanceSettleAccGMF | accounts |
 
 
 ## Información del Legado
@@ -15,7 +15,7 @@
 | Operación | updateUsingPOST |
 | Entidad | AST |
 | Plataforma | IIB |
-| Protocolo |  |
+| Protocolo | HTTPS |
 | Formato | JSON |
 | Modelo Consumo | Asíncrono |
 
