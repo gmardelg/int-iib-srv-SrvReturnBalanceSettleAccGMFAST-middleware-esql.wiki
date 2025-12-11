@@ -3,9 +3,7 @@
 ## Especificación Técnica Servicio: "SrvReturnBalanceSettleAccGMFAST" - "AddReturnBalanceSettleAccGMF"
 
 ## Información Mensajería
-| No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
-| --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvReturnBalanceSettleAccGMFAST | u6ru76er7xw64us6u | SOFIA | AST | AddReturnBalanceSettleAccGMF | accounts |
+
 
 
 ## Información del Legado
