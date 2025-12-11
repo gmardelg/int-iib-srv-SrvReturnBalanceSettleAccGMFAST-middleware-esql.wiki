@@ -17,7 +17,7 @@
 | Plataforma | IIB |
 | Protocolo | HTTPS |
 | Formato | JSON |
-| Modelo Consumo |  |
+| Modelo Consumo | Asíncrono |
 
 ## Contexto de exposicion Backend
 
