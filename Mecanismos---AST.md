@@ -36,7 +36,7 @@
 | Operación                 | updateUsingPOST |
 | Plataforma Origen         | ESB |
 | Plataforma Destino        | AST |
-| Protocolo                 | HTTPS |
+| Protocolo                 |  |
 | Formato                   | JSON |
 
 ## Mensaje Solicitud
