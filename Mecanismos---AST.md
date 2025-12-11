@@ -16,7 +16,7 @@
 | Entidad | AST |
 | Plataforma | IIB |
 | Protocolo | HTTPS |
-| Formato | JSON |
+| Formato | XML |
 | Modelo Consumo | Request/Reply Síncrono |
 
 ## Contexto de exposicion Backend
