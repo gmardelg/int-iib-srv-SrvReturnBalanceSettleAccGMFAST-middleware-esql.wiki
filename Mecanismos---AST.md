@@ -21,12 +21,12 @@
 
 ## Contexto de exposicion Backend
 
-| Contexto                | /gmf/v0/gmf/update |
+| Contexto                | iuvlshvsdh |
 | ----------------------- | ------------------------------------------- |
-| Seguridad               | HTTPS |
-| Nombre MPG/WSP          | mpg.iib.to.ast.gmf.lgy.int |
-|  Internal/External      | Internal |
-| Contrato (WSDL/Swagger) | Swagger - ASTGMF.json |
+| Seguridad               | Si aplica |
+| Nombre MPG/WSP          |  |
+|  Internal/External      | External |
+| Contrato (WSDL/Swagger) | iugfweuigewiuefw |
 
 ## Mapeos
 
