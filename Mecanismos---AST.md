@@ -503,5 +503,5 @@
 | ------------------------- | ------------------- |
 | Nombre de la tabla en BD: |  esb_homologation |
 | Si se guarda en cache indicar su nombre: | HOMOLOGATIONS |
-| Indicar Atributo (NOM_ATTRIBUTE): | Canal|
+| Indicar Atributo (NOM_ATTRIBUTE): | SimsJim |
 | Campo a homologar:        | FocusLand |
