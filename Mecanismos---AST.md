@@ -69,7 +69,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId</td>
+      <td>v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:MQRFH2</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -279,7 +279,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/statusCode</td>
+      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/MQRFH2</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -415,7 +415,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/body/Status/StatusCode</td>
+      <td>JSON/Data/body/Status/MQRFH2</td>
       <td>Long</td>
       <td>0..1</td>
       <td>N/A</td>
