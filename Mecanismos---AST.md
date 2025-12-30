@@ -79,7 +79,7 @@
       <td>1</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Código de la oficina en que se realiza el proceso.</td>
+      <td></td>
       <td>N/A</td>
       <td>N/A</td>
       <td>332</td>
@@ -95,7 +95,7 @@
       <td>19</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Número autogenerado de identificación del registro.</td>
+      <td></td>
       <td>N/A</td>
       <td>N/A</td>
       <td>20230415 111010</td>
@@ -289,7 +289,7 @@
       <td>N/A</td>
       <td>N/A</td>
       <td>Homologaciones</td>
-      <td>Codigo\_Respuesta\_IFX Homologado previamente con tabla IFX</td>
+      <td></td>
       <td>N/A</td>
       <td>N/A</td>
       <td>0</td>
@@ -373,7 +373,7 @@
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Cuenta abono</td>
+      <td></td>
       <td>N/A</td>
       <td>N/A</td>
       <td>1</td>
@@ -421,7 +421,7 @@
       <td>N/A</td>
       <td>N/A</td>
       <td>Homologaciones</td>
-      <td>Codigo\_Respuesta\_IFX Homologado previamente con tabla IFX</td>
+      <td></td>
       <td>N/A</td>
       <td>N/A</td>
       <td>100</td>
@@ -471,8 +471,7 @@
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Codigo\_Respuesta\_HOST                                          
-	  Se mapea únicamente la parte numérica del código de la respuesta</td>
+      <td></td>
       <td>N/A</td>
       <td>N/A</td>
       <td>2011</td>
