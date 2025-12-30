@@ -504,4 +504,4 @@
 | Nombre de la tabla en BD: |  esb_homologation |
 | Si se guarda en cache indicar su nombre: | HOMOLOGATIONS |
 | Indicar Atributo (NOM_ATTRIBUTE): | Canal|
-| Campo a homologar:        | Channel |
+| Campo a homologar:        | FocusLand |
