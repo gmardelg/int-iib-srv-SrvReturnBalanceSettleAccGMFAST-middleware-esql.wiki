@@ -21,7 +21,7 @@
 
 ## Contexto de exposicion Backend
 
-| Contexto                | N/A |
+| Contexto                | /gmf/v0/gmf/update |
 | ----------------------- | ------------------------------------------- |
 | Seguridad               | HTTPS |
 | Nombre MPG/WSP          | mpg.iib.to.ast.gmf.lgy.int |
