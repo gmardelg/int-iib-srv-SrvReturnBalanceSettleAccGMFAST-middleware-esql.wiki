@@ -23,7 +23,7 @@
 
 | Contexto                | /gmf/v0/gmf/update |
 | ----------------------- | ------------------------------------------- |
-| Seguridad               | HTTPS |
+| Seguridad               | Si aplica |
 | Nombre MPG/WSP          | mpg.iib.to.ast.gmf.lgy.int |
 |  Internal/External      | Internal |
 | Contrato (WSDL/Swagger) | Swagger - ASTGMF.json |
