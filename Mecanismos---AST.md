@@ -24,7 +24,7 @@
 | Contexto                | /gmf/v0/gmf/update |
 | ----------------------- | ------------------------------------------- |
 | Seguridad               | N/A |
-| Nombre MPG/WSP          | mpg.iib.to.ast.gmf.lgy.int |
+| Nombre MPG/WSP          | N/A|
 |  Internal/External      | Internal |
 | Contrato (WSDL/Swagger) | Swagger - ASTGMF.json |
 
