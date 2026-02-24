@@ -496,7 +496,7 @@
   </tbody>
 </table>
 
-##Homologaciones
+## Homologaciones
 			
 | Nombre de la BD:          | AUDITORIA |
 | ------------------------- | ------------------- |
