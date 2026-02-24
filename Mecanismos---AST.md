@@ -25,7 +25,7 @@
 | ----------------------- | ------------------------------------------- |
 | Seguridad               | N/A |
 | Nombre MPG/WSP          | mpg.iib.to.ast.gmf.lgy.int |
-|  Internal/External      | Internal |
+|  Internal/External      | N/A |
 | Contrato (WSDL/Swagger) | Swagger - ASTGMF.json |
 
 ## Mapeos
