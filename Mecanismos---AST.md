@@ -498,7 +498,7 @@
 
 ## Homologaciones
 			
-| Nombre de la BD:          | AUDITORIA |
+| Nombre de la BD:          | N/A |
 | ------------------------- | ------------------- |
 | Nombre de la tabla en BD: |  N/A |
 | Si se guarda en cache indicar su nombre: | HOMOLOGATIONS |
