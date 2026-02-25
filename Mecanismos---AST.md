@@ -498,9 +498,9 @@
 
 ## Homologaciones
 			
-| Nombre de la BD:          |  |
+| Nombre de la BD:          | AUDITORIA |
 | ------------------------- | ------------------- |
-| Nombre de la tabla en BD: |  N/A |
-| Si se guarda en cache indicar su nombre: | HOMOLOGATIONS |
+| Nombre de la tabla en BD: |  esb_homologation |
+| Si se guarda en cache indicar su nombre: | N/A |
 | Indicar Atributo (NOM_ATTRIBUTE): | Canal |
 | Campo a homologar:        | channel |
