@@ -500,7 +500,7 @@
 			
 | Nombre de la BD:          | AUDITORIA |
 | ------------------------- | ------------------- |
-| Nombre de la tabla en BD: |  N/A |
+| Nombre de la tabla en BD: |  iwqubdiqudiuqwd |
 | Si se guarda en cache indicar su nombre: | Canal|
 | Indicar Atributo (NOM_ATTRIBUTE): | Canal |
 | Campo a homologar:        | channel |
