@@ -501,6 +501,6 @@
 | Nombre de la BD:          | AUDITORIA |
 | ------------------------- | ------------------- |
 | Nombre de la tabla en BD: |  esb_homologation |
-| Si se guarda en cache indicar su nombre: | N/A |
+| Si se guarda en cache indicar su nombre: | iwfw9iegfbwiufgbawiuebf |
 | Indicar Atributo (NOM_ATTRIBUTE): | Canal |
 | Campo a homologar:        | channel |
