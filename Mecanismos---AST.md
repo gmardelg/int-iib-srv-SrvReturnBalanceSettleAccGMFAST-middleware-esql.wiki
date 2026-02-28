@@ -79,7 +79,7 @@
       <td>1</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td></td>
+      <td>test1</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>332</td>
@@ -95,7 +95,7 @@
       <td>19</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td></td>
+      <td>test2</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>20230415 111010</td>
