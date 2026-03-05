@@ -8,7 +8,7 @@
 | 1   | SrvReturnBalanceSettleAccGMFAST | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | AST | ModifyOverdraftLine.md | accounts |
 
 
-## Información del Legado
+## Informacion del Legado
 
 | Servicio | GMF |
 | -------------------------- | -------------------------- |
