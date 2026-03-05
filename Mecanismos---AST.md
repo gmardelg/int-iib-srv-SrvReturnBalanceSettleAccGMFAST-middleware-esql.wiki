@@ -280,7 +280,7 @@ ESB</th>
  </thead>
  <tbody>
   <tr>
-   <td>N/A</td>
+   <td>[N/A](v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:MQRFH2)</td>
    <td>N/A</td>
    <td>N/A</td>
    <td>N/A</td>
