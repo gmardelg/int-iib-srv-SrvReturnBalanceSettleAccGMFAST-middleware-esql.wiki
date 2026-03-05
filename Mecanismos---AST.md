@@ -5,7 +5,7 @@
 ## Informacion Mensajeria
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvReturnBalanceSettleAccGMFAST | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | AST | ModifyOverdraftLine.md | accounts |
+| 1   | SrvReturnBalanceSettleAccGMFAST | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | Flexcube | ModifyOverdraftLine.md | accounts |
 
 
 ## Informacion del Legado
@@ -13,7 +13,7 @@
 | Servicio | GMF |
 | -------------------------- | -------------------------- |
 | Operación | updateUsingPOST |
-| Entidad | AST |
+| Entidad | Flexcube |
 | Plataforma | IIB |
 | Protocolo | HTTPS |
 | Formato | JSON |
