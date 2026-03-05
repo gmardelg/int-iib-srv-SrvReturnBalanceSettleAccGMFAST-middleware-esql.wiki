@@ -280,7 +280,7 @@ ESB</th>
  </thead>
  <tbody>
   <tr>
-   <td>v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:MQRFH2</td>
+   <td>N/A</td>
    <td>N/A</td>
    <td>N/A</td>
    <td>N/A</td>
@@ -314,7 +314,7 @@ ESB</th>
    <td>N/A</td>
    <td>N/A</td>
    <td>N/A</td>
-   <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusDesc</td>
+   <td>v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:MQRFH2</td>
    <td>String</td>
    <td>1</td>
    <td>N/A</td>
