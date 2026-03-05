@@ -251,134 +251,80 @@
 ## Mensaje Respuesta
 ### Mensaje Respuesta Exitosa
 
-<table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th colspan="14">Mensaje Respuesta Exitoso</th>
-    </tr>
-    <tr>
-      <th colspan="4">Campo Destino<br>AST</th>
-      <th colspan="10">Campo Origen<br>ESB</th>
-    </tr>
-    <tr>
-      <th>Nombre</th>
-      <th>Tipo</th>
-      <th>Cardinalidad</th>
-      <th>Longitud</th>
-      <th>Nombre</th>
-      <th>Tipo</th>
-      <th>Cardinalidad</th>
-      <th>Longitud</th>
-      <th>Formato</th>
-      <th>Procedimiento</th>
-      <th>Descripción</th>
-      <th>Ofuscamiento</th>
-      <th>Método</th>
-      <th>Ejemplo</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/MQRFH2</td>
-      <td>String</td>
-      <td>1</td>
-      <td>N/A</td>
-      <td>JSON/Data/body/Status/StatusCode</td>
-      <td>Long</td>
-      <td>0..1</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>Homologaciones</td>
-      <td></td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/statusCode</td>
-      <td>String</td>
-      <td>1</td>
-      <td>N/A</td>
-      <td>JSON/Data/body/Status/Severity</td>
-      <td>String</td>
-      <td>0..1</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>Homologaciones</td>
-      <td>Severidad\_error.
-	  Se homologa el valor del campo origen</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>SUCCESS</td>
-    </tr>
-    <tr>
-      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/statusCode</td>
-      <td>String</td>
-      <td>1</td>
-      <td>N/A</td>
-      <td>JSON/Data/body/Status/StatusDesc</td>
-      <td>String</td>
-      <td>0..1</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>Homologaciones</td>
-      <td>Mensaje respuesta
-	  Homologado previamente con tabla IFX</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>Transaccion Exitosa</td>
-    </tr>
-    <tr>
-      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/statusCode</td>
-      <td>String</td>
-      <td>1</td>
-      <td>N/A</td>
-      <td>JSON/Data/body/Status/AdditionalStatus/StatusCode</td>
-      <td>Long</td>
-      <td>0..1</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>Mapeo</td>
-      <td>Codigo\_Respuesta\_HOST                                          
-	  Se mapea únicamente la parte numérica del código de la respuesta</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>2011</td>
-    </tr>
-    <tr>
-      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/statusDesc</td>
-      <td>String</td>
-      <td>1</td>
-      <td>N/A</td>
-      <td>JSON/Data/body/Status/AdditionalStatus/StatusDesc</td>
-      <td>String</td>
-      <td>0..1</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>Mapeo</td>
-      <td>Mensaje\_Respuesta\_HOST                                      
-	  Se concatenan el código y la descripción entregados por FC separados por “::”</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>GW-ROUT0003::No data found for the service, operation and source combination</td>
-    </tr>
-    <tr>
-      <td>JSON/Data/trace/rqUID</td>
-      <td>String</td>
-      <td>1</td>
-      <td>N/A</td>
-      <td>JSON/Data/body/ApprovalId</td>
-      <td>String</td>
-      <td>0..1</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>Mapeo</td>
-      <td></td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>1</td>
-    </tr>
-  </tbody>
+<table border='1' cellspacing='0' cellpadding='5'>
+ <thead>
+  <tr>
+   <th colspan='14'>Mensaje Respuesta Exitoso</th>
+  </tr>
+  <tr>
+   <th colspan='4'>Campo Destino
+Backend</th>
+   <th colspan='10'>Campo Origen
+ESB</th>
+  </tr>
+  <tr>
+   <th>Nombre</th>
+   <th>Tipo</th>
+   <th>Cardinalidad</th>
+   <th>Longitud</th>
+   <th>Nombre</th>
+   <th>Tipo</th>
+   <th>Cardinalidad</th>
+   <th>Longitud</th>
+   <th>Formato</th>
+   <th>Procedimiento</th>
+   <th>Descripcion</th>
+   <th>Metodo de Ofuscamiento</th>
+   <th>Ejemplo</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusCode</td>
+   <td>Long</td>
+   <td>1</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>Constante</td>
+   <td>Codigo de Respuesta exitosa</td>
+   <td></td>
+   <td>0</td>
+  </tr>
+  <tr>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:Severity</td>
+   <td>String</td>
+   <td>1</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>Constante</td>
+   <td>Codigo IFX</td>
+   <td></td>
+   <td>Info</td>
+  </tr>
+  <tr>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusDesc</td>
+   <td>String</td>
+   <td>1</td>
+   <td>N/A</td>
+   <td>N/A</td>
+   <td>Constante</td>
+   <td>Estado de la transaccion</td>
+   <td></td>
+   <td>Transaccion Exitosa</td>
+  </tr>
+ </tbody>
 </table>
 
 ### Mensaje Respuesta Error
