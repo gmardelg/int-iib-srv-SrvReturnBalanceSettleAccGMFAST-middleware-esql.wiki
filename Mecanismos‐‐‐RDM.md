@@ -6,5 +6,5 @@
 | Entidad | FLEXCUBE |
 | Plataforma | IIB |
 | Protocolo | HTTPS |
-| Formato | XML |
+| Formato | JSON |
 | Modelo Consumo | Asíncrono |
