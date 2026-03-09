@@ -48,7 +48,7 @@
     </tr>
     <tr>
       <th colspan="4">Campo Origen<br>ESB</th>
-      <th colspan="10">Campo Destino<br>AST</th>
+      <th colspan="9">Campo Destino<br>AST</th>
     </tr>
     <tr>
       <th>Nombre</th>
@@ -259,7 +259,7 @@
   <tr>
    <th colspan='4'>Campo Destino
 Backend</th>
-   <th colspan='10'>Campo Origen
+   <th colspan='9'>Campo Origen
 ESB</th>
   </tr>
   <tr>
@@ -336,7 +336,7 @@ ESB</th>
     </tr>
     <tr>
       <th colspan="4">Campo Destino<br>Backend</th>
-      <th colspan="10">Campo Origen<br>ESB</th>
+      <th colspan="9">Campo Origen<br>ESB</th>
     </tr>
     <tr>
       <th>Nombre</th>
