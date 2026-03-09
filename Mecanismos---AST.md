@@ -350,7 +350,6 @@ ESB</th>
       <th>Formato</th>
       <th>Procedimiento</th>
       <th>Descripción</th>
-      <th>Ofuscamiento</th>
       <th>Método</th>
       <th>Ejemplo</th>
     </tr>
@@ -369,7 +368,6 @@ ESB</th>
       <td>Homologaciones</td>
       <td></td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>100</td>
     </tr>
     <tr>
@@ -385,7 +383,6 @@ ESB</th>
       <td>Homologaciones</td>
       <td>Severidad\_error.
 	  Se homologa el valor del campo origen</td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>FAILURE</td>
     </tr>
@@ -403,7 +400,6 @@ ESB</th>
       <td>Mensaje respuesta
 	  Homologado previamente con tabla IFX</td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>No es posible procesar la transaccion- Comuniquese con la entidad</td>
     </tr>
     <tr>
@@ -418,7 +414,6 @@ ESB</th>
       <td>N/A</td>
       <td>Mapeo</td>
       <td></td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>2011</td>
     </tr>
@@ -435,7 +430,6 @@ ESB</th>
       <td>Mapeo</td>
       <td>Mensaje\_Respuesta\_HOST                                      
 	  Se concatenan el código y la descripción entregados por FC separados por “::”</td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>GW-ROUT0003::No data found for the service, operation and source combination</td>
     </tr>
