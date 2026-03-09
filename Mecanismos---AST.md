@@ -357,7 +357,7 @@ ESB</th>
   </thead>
   <tbody>
     <tr>
-      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/statusCode</td>
+      <td>JSON/Data/HTTPResponseHeader/statusJSON/Data/HTTPResponseHeader/MQRFH2</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
