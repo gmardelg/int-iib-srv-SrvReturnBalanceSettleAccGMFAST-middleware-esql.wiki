@@ -72,7 +72,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/body/codOficina</td>
+      <td>Data/body/codOficina</td>
       <td>String</td>
       <td>1</td>
       <td>1</td>
@@ -87,7 +87,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/body/idRegistro</td>
+      <td>Data/body/idRegistro</td>
       <td>String</td>
       <td>1</td>
       <td>19</td>
@@ -102,7 +102,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/body/nomOficina</td>
+      <td>Data/body/nomOficina</td>
       <td>String</td>
       <td>1</td>
       <td>15</td>
@@ -117,7 +117,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/body/usuario</td>
+      <td>Data/body/usuario</td>
       <td>String</td>
       <td>1</td>
       <td>20</td>
@@ -132,7 +132,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/trace/branchId</td>
+      <td>Data/trace/branchId</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -147,7 +147,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/trace/channel</td>
+      <td>Data/trace/channel</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -162,7 +162,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/trace/ipAddr</td>
+      <td>Data/trace/ipAddr</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -177,7 +177,7 @@
       <td>N/A</td>
       <td>N/A</td>
       <td>N/A</td>
-      <td>JSON/Data/trace/reverse</td>
+      <td>Data/trace/reverse</td>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
@@ -192,7 +192,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/trace/rqUID</td>
+      <td>Data/trace/rqUID</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -207,7 +207,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/trace/userId</td>
+      <td>Data/trace/userId</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -222,7 +222,7 @@
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>JSON/Data/trace/workingDay</td>
+      <td>Data/trace/workingDay</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
