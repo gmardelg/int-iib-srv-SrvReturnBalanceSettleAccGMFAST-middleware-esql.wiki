@@ -68,7 +68,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:MQRFH2</td>
+      <td>v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:StatusCode</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
