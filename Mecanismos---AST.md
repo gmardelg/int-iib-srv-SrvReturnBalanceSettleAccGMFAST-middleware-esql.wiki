@@ -62,7 +62,6 @@
       <th>Formato</th>
       <th>Procedimiento</th>
       <th>Descripción</th>
-      <th>Ofuscamiento</th>
       <th>Método</th>
       <th>Ejemplo</th>
     </tr>
@@ -81,7 +80,6 @@
       <td>Mapeo</td>
       <td>test1</td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>332</td>
     </tr>
     <tr>
@@ -96,7 +94,6 @@
       <td>N/A</td>
       <td>Mapeo</td>
       <td>test2</td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>20230415 111010</td>
     </tr>
@@ -113,7 +110,6 @@
       <td>Mapeo</td>
       <td>Nombre de la oficina en que se realiza el proceso.</td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>Centro</td>
     </tr>
     <tr>
@@ -128,7 +124,6 @@
       <td>N/A</td>
       <td>Mapeo</td>
       <td>Documento del usuario en SOFIA que ejecuta el proceso</td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>12354655664</td>
     </tr>
@@ -145,7 +140,6 @@
       <td>Mapeo</td>
       <td>Mapeo al valor del campo Origen</td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>80</td>
     </tr>
     <tr>
@@ -156,7 +150,6 @@
       <td>JSON/Data/trace/channel</td>
       <td>String</td>
       <td>1</td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>Homologaciones</td>
       <td>Homologar a través de la funcion common.functions.global.cache.getDataHomologationCache con los parámetros: Constante 'FCUBS', constante 'Canal', mapeo campo origen, constante 'HOMOLOGATIONS'</td>
@@ -177,7 +170,6 @@
       <td>Mapeo</td>
       <td>Mapeo al valor del campo Origen</td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>10,200,157,5</td>
     </tr>
     <tr>
@@ -192,7 +184,6 @@
       <td>N/A</td>
       <td>Constante</td>
       <td>Valor Constante "false"</td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>false</td>
     </tr>
@@ -209,7 +200,6 @@
       <td>Mapeo</td>
       <td>Mapeo al valor del campo Origen</td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>112123123</td>
     </tr>
     <tr>
@@ -225,7 +215,6 @@
       <td>Mapeo</td>
       <td>Mapeo al valor del campo Origen</td>
       <td>N/A</td>
-      <td>N/A</td>
       <td>454546546</td>
     </tr>
     <tr>
@@ -240,7 +229,6 @@
       <td>YYYYMMDD HHMMSS</td>
       <td>Mapeo</td>
       <td>Mapeo al valor del campo Origen en formato YYYYMMDD HHMMSS</td>
-      <td>N/A</td>
       <td>N/A</td>
       <td>20230415 111010</td>
     </tr>
