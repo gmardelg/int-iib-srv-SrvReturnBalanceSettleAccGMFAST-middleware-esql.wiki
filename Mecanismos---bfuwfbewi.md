@@ -409,7 +409,7 @@
       <td>A</td>
     </tr>
     <tr>
-      <td>v1:EndorsementCustomerDepositRequest/v1:EndorsementCustomerDepositRq/v1:JointholdersName[]/ifx:LegalName</td>
+      <td>N/A</td>
       <td>String</td>
       <td>1..1</td>
       <td>N/A</td>
