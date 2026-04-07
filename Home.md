@@ -8,7 +8,7 @@ AST
 
 ## Repositorio Fachada de la funcionalidad
 
-[int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql](https://github.com/gmardelg/int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql/wiki)
+[int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql](https://github.com/gmardelg/int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql.git)
 
 ## Fecha Elaboracion
 
