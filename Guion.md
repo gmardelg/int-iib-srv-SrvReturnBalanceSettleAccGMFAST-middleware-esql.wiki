@@ -66,7 +66,7 @@ MQ-SrvDebitToAccountOrch.mq y Verify_MQ-SrvDebitToAccountOrch.mq que se encuentr
 
 runmqsc QMNAME  < /FOLDERPATH/*MQ-SrvDebitToAccountOrch.mq* |tee MQ-SrvDebitToAccountOrch.log
 
-runmqsc QMNAME  < /FOLDERPATH/Verify_MQ-SrvDebitToAcc.mq |tee Verify_MQ-SrvDebitToAccountOrch.log
+runmqsc QMNAME  < /FOLDERPATH/Verify_MQ-SrvDebitToAccountOrch.mq |tee Verify_MQ-SrvDebitToAccountOrch.log
 
 1. Verificar que los dos scripts no generen errores.
 1. Descargar los archivos MQ-SrvDebitToAccountOrch.log y Verify_MQ-SrvDebitToAccountOrch.log que se generan en el punto 2 como soporte de evidencias del despliegue.
@@ -123,7 +123,7 @@ Utilizando una herramienta de transferencia de archivos remota (Ej, WinSCP) cone
 
 runmqsc QMNAME  < /FOLDERPATH/Reverse_MQ-SrvDebitToAccountOrch.mq |tee Reverse_MQ-SrvDebitToAccountOrch.log
 
-runmqsc QMNAME  < /FOLDERPATH/Verify_MQ-SrvDebitToAcc.mq |tee Verify_MQ-SrvDebitToAccountOrch.log
+runmqsc QMNAME  < /FOLDERPATH/Verify_MQ-SrvDebitToAccountOrch.mq |tee Verify_MQ-SrvDebitToAccountOrch.log
 
 1. Verificar que los dos scripts no generen errores.
 1. Descargar los archivos Reverse_MQ-SrvDebitToAccountOrch.log y Verify_MQ-SrvDebitToAccountOrch.log que se generan en el punto 2 como soporte de evidencias del despliegue.
