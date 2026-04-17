@@ -59,7 +59,7 @@ Para el montaje de los servicios de SrvDebitToAccountOrch que cubren los escenar
 
 Utilizando una herramienta de transferencia de archivos remota (p.e: WinSCP) conectarse al servidor de IIB con el usuario mqsi y copiar los scripts de configuración de objetos MQ: 
 
-MQ-SrvDebitToAccountOrch.mq y Verify_MQ-SrvDebitToAccountOrch.mq que se encuentran en el directorio */FOLDERPATH/MQ*.
+MQ-SrvDebitToAccountOrch.mq y  que se encuentran en el directorio */FOLDERPATH/MQ*.
 
 1. Utilizando la consolaSSH (Putty) asignar permisos (775) sobre los scripts en el servidor.
 1. Utilizando la consolaSSH (Putty) ejecutar los siguientes comandos como usuario mqsi:
